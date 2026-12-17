@@ -22,7 +22,7 @@ _extends: dutchdronesquad/.github
 name-template: "service-v$RESOLVED_VERSION"
 ```
 
-List settings such as `categories` are replaced as a whole when extended. Prefer a complete local list when a repository needs substantially different categories. The shared configuration uses Release Drafter v7.7.0's current syntax.
+List settings such as `categories` are replaced as a whole when extended. Prefer a complete local list when a repository needs substantially different categories. The shared configuration uses Release Drafter v8 pull request variables.
 
 ## Labels
 
